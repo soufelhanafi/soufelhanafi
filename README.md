@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there 👋, I'm Soufian Elhanafi
 
-<!--
-**soufelhanafi/soufelhanafi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Full-Stack Developer | Java & Spring Boot Enthusiast | Angular & React Fan**  
 
-Here are some ideas to get you started:
+🚀 **About Me:**  
+- Building scalable APIs & web apps 🛠️  
+- AI-assisted development 🤖  
+- Passionate about clean code & best practices ✨  
+- Always learning new tech and frameworks 📚  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 **Tech Stack:**  
+- **Backend:** Java, Spring Boot, Hibernate, MyBatis, jOOQ  
+- **Frontend:** React, Angular, TypeScript, HTML, CSS  
+- **Database:** MySQL, PostgreSQL, H2  
+- **Tools & DevOps:** Docker, Git, Jenkins, PM2, AWS  
+
+⚡ **Fun Facts:**  
+- Coffee addict ☕  
+- Poker player ♠️♥️♦️♣️  
+- Always up for coding challenges 🏆  
+
+📫 **Connect with Me:**  
+- [LinkedIn](https://www.linkedin.com/in/soufianelhanafi/)
+- [Email](soufelhanafi@gmail.com)
